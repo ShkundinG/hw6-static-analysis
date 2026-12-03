@@ -6,7 +6,7 @@ $ python -m bandit -r tests
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.6
-Run started:2026-12-03 12:15:08.441879+00:00
+Run started:2026-12-03 12:22:28.500423+00:00
 
 Test results:
 >> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
@@ -23,96 +23,96 @@ Test results:
    Severity: Low   Confidence: High
    CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b603_subprocess_without_shell_equals_true.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:47:22
-46	        with log_path.open("w", encoding="utf-8") as log:
-47	            process = subprocess.Popen(
-48	                [str(Path(java).resolve()), "-jar", "HomeTask04Java.jar"],
-49	                cwd=server_dir,
-50	                stdin=subprocess.PIPE,
-51	                stdout=log,
-52	                stderr=subprocess.STDOUT,
-53	                text=True,
-54	            )
-55	            try:
+   Location: tests\ru\hse\client\TestServerClientSystem.py:61:22
+60	        with log_path.open("w", encoding="utf-8") as log:
+61	            process = subprocess.Popen(
+62	                [str(Path(java).resolve()), "-jar", "HomeTask04Java.jar", str(port)],
+63	                cwd=server_dir,
+64	                stdin=subprocess.PIPE,
+65	                stdout=log,
+66	                stderr=subprocess.STDOUT,
+67	                text=True,
+68	            )
+69	            try:
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:88:8
-87	        # assert
-88	        assert account is not None
-89	        assert isinstance(account.active_session, int)
+   Location: tests\ru\hse\client\TestServerClientSystem.py:100:8
+99	        # assert
+100	        assert account is not None
+101	        assert isinstance(account.active_session, int)
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:89:8
-88	        assert account is not None
-89	        assert isinstance(account.active_session, int)
-90	
+   Location: tests\ru\hse\client\TestServerClientSystem.py:101:8
+100	        assert account is not None
+101	        assert isinstance(account.active_session, int)
+102	
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:91:8
-90	
-91	        assert self.client.logout(account)
-92	
+   Location: tests\ru\hse\client\TestServerClientSystem.py:103:8
+102	
+103	        assert client.logout(account)
+104	
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:97:8
-96	        account = self.client.register(login, "somePassword")
-97	        assert account is not None
-98	        assert self.client.logout(account)
+   Location: tests\ru\hse\client\TestServerClientSystem.py:110:8
+109	        account = client.register(login, "somePassword")
+110	        assert account is not None
+111	        assert client.logout(account)
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:98:8
-97	        assert account is not None
-98	        assert self.client.logout(account)
-99	
+   Location: tests\ru\hse\client\TestServerClientSystem.py:111:8
+110	        assert account is not None
+111	        assert client.logout(account)
+112	
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:104:8
-103	        # assert
-104	        assert account is not None
-105	        assert isinstance(account.active_session, int)
+   Location: tests\ru\hse\client\TestServerClientSystem.py:117:8
+116	        # assert
+117	        assert account is not None
+118	        assert isinstance(account.active_session, int)
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:105:8
-104	        assert account is not None
-105	        assert isinstance(account.active_session, int)
-106	
+   Location: tests\ru\hse\client\TestServerClientSystem.py:118:8
+117	        assert account is not None
+118	        assert isinstance(account.active_session, int)
+119	
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.2/plugins/b101_assert_used.html
-   Location: tests\ru\hse\client\TestServerClientSystem.py:107:8
-106	
-107	        assert self.client.logout(account)
+   Location: tests\ru\hse\client\TestServerClientSystem.py:120:8
+119	
+120	        assert client.logout(account)
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
@@ -2063,7 +2063,7 @@ Test results:
 --------------------------------------------------
 
 Code scanned:
-	Total lines of code: 1320
+	Total lines of code: 1333
 	Total lines skipped (#nosec): 0
 	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
 

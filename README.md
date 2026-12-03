@@ -14,4 +14,4 @@ python -m pip install -r requirements-ci.txt
 python scripts/static_analysis.py
 ```
 
-Фактический отчёт сохраняется в `build/static-analysis.md`. Системные тесты запускают сервер из приложенных JAR-файлов и используют порт 7000.
+Фактический отчёт сохраняется в `build/static-analysis.md`. Системные тесты запускают сервер из приложенных JAR-файлов на свободном локальном порту.

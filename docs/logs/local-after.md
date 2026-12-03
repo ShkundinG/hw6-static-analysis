@@ -56,7 +56,7 @@ $ python -m bandit -r src
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.6
-Run started:2026-12-03 12:15:16.355683+00:00
+Run started:2026-12-03 12:22:00.190506+00:00
 
 Test results:
 	No issues identified.
@@ -87,7 +87,7 @@ Files skipped (0):
 ````text
 $ python -m pytest -q
 .......................................................................  [100%]
-71 passed in 6.49s
+71 passed in 8.63s
 ````
 
 Код завершения **0**.
